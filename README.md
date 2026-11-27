@@ -1,145 +1,199 @@
+# Dione Castro Alves
+
+**Python Backend Engineer · Full Stack Developer · Applied AI · Founder da InNovaIdeia**
+
+Construo produtos digitais e soluções de software que conectam **engenharia backend, dados, automação e inteligência artificial**. Atuo principalmente com Python, APIs REST, arquitetura de aplicações, integrações e produtos web.
+
+Fundador da **[InNovaIdeia Assessoria em Tecnologia®](https://innovaideia-github-io.vercel.app/)** — consultoria e desenvolvimento de soluções tecnológicas.
+
 <div align="center">
-
-# 🚀 Dione Castro Alves
-
-**Desenvolvedor Python & Full Stack · IA Aplicada · Consultoria Tecnológica**
-
-Fundador da [InNovaIdeia Assessoria em Tecnologia®](https://innovaideia-github-io.vercel.app/)
-
-*Transformo desafios de negócio em software: APIs, plataformas web, automações e soluções com inteligência artificial.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dione%20Castro%20Alves-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dione-castro-alves)
 [![Portfólio](https://img.shields.io/badge/Portfólio-InNovaIdeia-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://innovaideia-github-io.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Foxactive1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Foxactive1)
-[![E-mail](https://img.shields.io/badge/E--mail-innovaideia2023@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:innovaideia2023@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:innovaideia2023@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Perfil profissional
 
-Sou consultor tecnológico e desenvolvedor full stack, fundador da **InNovaIdeia Assessoria em Tecnologia®**. Trabalho na criação de aplicações web, APIs, sistemas de gestão, integrações e recursos de IA aplicada.
+Sou desenvolvedor e consultor tecnológico, com formação técnica em Processamento de Dados e graduação em **Análise e Desenvolvimento de Sistemas (ADS) — Anhanguera** em andamento.
 
-Tenho formação técnica em Processamento de Dados e curso **Análise e Desenvolvimento de Sistemas** na Anhanguera. Também desenvolvo e testo projetos em ambientes desktop e mobile, incluindo Linux e Termux.
+Minha atuação combina desenvolvimento backend e frontend, modelagem de dados, integração de serviços e aplicação prática de IA. Também mantenho projetos e ambientes de desenvolvimento em Linux e Android/Termux, explorando execução local, portabilidade e restrições de infraestrutura.
 
-Meu foco é construir soluções úteis para operações reais, com atenção à arquitetura, segurança, manutenção e experiência de uso.
-
----
-
-## 🚀 Projetos recentes
-
-| Projeto | O que estou construindo | Tecnologias |
-|---|---|---|
-| [**SyncroWay**](https://github.com/Foxactive1/syncroway) · privado | Marketplace regional com clientes, lojas, prestadores e motoristas; catálogo, carrinho, pedidos e entregas por loja. | Flask 3 · Flask-SQLAlchemy · Flask-Migrate · JWT · SQLite/PostgreSQL · JavaScript · pytest |
-| [**InNova Plataforma**](https://github.com/Foxactive1/innova-plataforma) | Showroom automotivo com API para veículos, leads e configurações, autenticação administrativa e integração do frontend. | FastAPI · SQLAlchemy 2 · Pydantic · JWT · SQLite/PostgreSQL (Neon) · JavaScript |
-| [**InDataLab**](https://github.com/Foxactive1/indatalab) | Laboratório web para notebooks, execução de células, análise de dados e assistência por IA. | Flask 3 · SQLAlchemy 2 · Flask-Migrate · Pandas · DuckDB · Groq · SQLite/PostgreSQL |
-| [**InNovaERP**](https://github.com/Foxactive1/ErP-innova) | Interface de ERP com módulos de vendas/PDV, estoque, clientes, financeiro e relatórios. | HTML · CSS · JavaScript · Font Awesome |
-
-> O SyncroWay é um projeto privado em desenvolvimento. Os demais links levam a repositórios públicos.
+**Áreas de atuação**
+- Backend Python: Flask, FastAPI, Django e APIs REST
+- Engenharia de software: arquitetura modular, autenticação, segurança e testes
+- Dados: SQL, PostgreSQL, SQLite, DuckDB e bancos orientados a grafos
+- IA aplicada: integração com LLMs, assistentes, RAG e automação
+- Full stack: JavaScript, React, HTML, CSS e interfaces responsivas
+- Entrega: Git, Docker, CI, Vercel, Render e ambientes Linux
 
 ---
 
-## 🧪 Outros projetos de IA e dados
+## Projetos em destaque
 
-- **DreamIA** — aplicação em React e TypeScript com Vite, integrando geração assistida por IA.
-- **Bandmate AI** — protótipo web para geração de ideias musicais com Groq.
-- **API Documental** — serviço de busca e perguntas sobre documentos, com provedores de modelos configuráveis.
-- **Recomendações com grafos** — experimentos com Neo4j e Kùzu para relacionar clientes e produtos.
+Projetos selecionados por relevância técnica e aderência ao meu foco em backend, dados e IA. Os status abaixo descrevem o estágio documentado nos repositórios; disponibilidade pública ou deploy não significa, por si só, homologação para produção.
+
+### 1. [SyncroWay — Marketplace regional](https://github.com/Foxactive1/syncroway_backend)
+
+**Backend:** [repositório](https://github.com/Foxactive1/syncroway_backend) · **Frontend:** [repositório](https://github.com/Foxactive1/syncroway_frontend)
+
+Marketplace que conecta clientes, lojistas, prestadores, motoristas e administradores, com fluxo de catálogo, pedidos, entregas e pagamentos.
+
+- Backend Flask com SQLAlchemy, JWT e suporte a PostgreSQL/SQLite
+- Frontend independente em HTML, Bootstrap e JavaScript modular
+- Integração opcional com Asaas, webhooks e fluxo de conciliação
+- Testes automatizados e CI com validação de migrações PostgreSQL
+- Documentação de deploy, configuração, pagamentos e operação
+
+**Tecnologias:** Python · Flask · SQLAlchemy · PostgreSQL · SQLite · JWT · JavaScript · pytest · Asaas
+
+### 2. [InDataPilot — Workspace de dados](https://github.com/Foxactive1/indatapilot)
+
+Ferramenta de linha de comando para organizar dados em workspaces locais, com catálogo auditável e consultas SQL.
+
+- Importação de CSV, JSON, JSONL, XLSX e Parquet
+- Consultas seguras com SQL `SELECT`/`WITH`
+- Exportação de dados e views nomeadas
+- Catálogo append-only para rastreabilidade das operações
+- Compatibilidade planejada/documentada para Termux, Linux e macOS
+
+**Status documentado:** versão 0.2.0, com 45 testes passando no README do projeto.
+
+**Tecnologias:** Python · SQLite · SQL · Pandas · PyArrow · pytest · Termux
+
+### 3. [InDataLab — Plataforma de notebooks com IA](https://github.com/Foxactive1/inDataLab_v2)
+
+Ambiente de notebooks para análise de dados, execução de código e assistência contextual por IA.
+
+- Execução de células Python, SQL e fluxos assistidos por IA
+- Serviços modulares para notebooks, datasets e execução
+- Histórico, auditoria, cache e memória contextual
+- Integração com LLM via Groq
+- Arquitetura Flask com frontend web
+
+**Status documentado:** beta; recursos avançados e hardening ainda fazem parte da evolução do produto.
+
+**Tecnologias:** Python · Flask · SQLAlchemy · React · Groq · SQLite/PostgreSQL
+
+### 4. [FormalizeAI — Engenharia de requisitos e arquitetura](https://github.com/Foxactive1/formalizeAi_v2)
+
+Assistente de IA que conduz entrevistas sobre requisitos e gera Software Design Documents (SDDs).
+
+- Entrevista conversacional e orquestração de geração
+- Validação de seções obrigatórias e pontuação de qualidade
+- Geração de documentos Markdown e PDF
+- Autenticação, rate limiting e cache
+- Persistência configurável com Supabase e opção de Redis
+
+**Versão descrita no README:** 4.1.
+
+**Tecnologias:** Python · Flask · Groq · JWT · Supabase · Redis · pytest
+
+### 5. [InNova Plataforma — Showroom automotivo](https://github.com/Foxactive1/innova-plataforma)
+
+Plataforma para revendas de veículos, com showroom público, painel administrativo e API.
+
+- API REST com FastAPI e SQLAlchemy 2
+- Cadastro e gestão de veículos, leads e configurações
+- Autenticação administrativa via JWT
+- Compatibilidade com SQLite e PostgreSQL/Neon
+- Frontend integrado progressivamente à API
+
+**Status documentado:** migração full stack em evolução; o README lista etapas de integração e preparação para produção.
+
+**Tecnologias:** Python · FastAPI · SQLAlchemy · Pydantic · JWT · PostgreSQL · JavaScript
+
+### 6. [InNovaERP — Gestão comercial](https://github.com/Foxactive1/ErP-innova)
+
+Interface demonstrativa de ERP com dashboard, PDV, clientes, produtos, estoque, relatórios e fluxo financeiro.
+
+- Operações de venda e controle de estoque
+- Cadastro de clientes e produtos
+- Relatórios com exportação CSV
+- Tema claro/escuro e interface responsiva
+
+**Status documentado:** demonstração frontend com persistência local via localStorage; ainda sem API ou banco compartilhado.
+
+**Tecnologias:** React · Vite · JavaScript · HTML · CSS
 
 ---
 
-## 🏢 InNovaIdeia
+## Stack tecnológica
 
-A **InNovaIdeia Assessoria em Tecnologia®** reúne consultoria, desenvolvimento de software e capacitação.
+**Backend e APIs**
 
-- Arquitetura e desenvolvimento de aplicações web e APIs REST
-- Sistemas de gestão, CRM, ERP e plataformas SaaS
-- Integração de LLMs, assistentes e automações
-- Análise de dados, relatórios e apoio à tomada de decisão
-- Treinamentos em Python, desenvolvimento web e IA aplicada
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
 
----
+**Frontend**
 
-## ⚙️ Tecnologias
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Backend e APIs**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logoColor=white)
+**Dados e persistência**
 
-**Frontend**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+![Kùzu](https://img.shields.io/badge/K%C3%B9zu-Graph%20Database-6B8E23?style=flat-square)
 
-**Dados e bancos**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
+**IA, automação e entrega**
 
-**IA e automação**  
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logoColor=white)
-
-**Entrega e ambiente**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Termux](https://img.shields.io/badge/Termux-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Termux](https://img.shields.io/badge/Termux-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 ---
 
-## 🎯 Foco atual
+## Em evolução
 
-- Evoluir aplicações Python com APIs bem estruturadas e bancos relacionais
-- Construir produtos de varejo, gestão e marketplace
-- Aplicar IA generativa, RAG e agentes em fluxos de trabalho reais
-- Aprimorar arquitetura, testes automatizados e deploy
+- Arquiteturas backend resilientes, seguras e testáveis
+- Produtos SaaS, marketplace e sistemas de gestão
+- IA generativa, RAG, agentes e integração de modelos
+- Engenharia de dados e bancos de grafos
+- Execução local e desenvolvimento Python em ambientes Android/Termux
 
 ---
 
-## 📈 Estatísticas GitHub
+## Estatísticas GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Foxactive1&show_icons=true&theme=dark&hide_border=true" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Foxactive1&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Linguagens mais usadas" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=Foxactive1&theme=dark&hide_border=true" alt="Sequência de contribuições" />
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Foxactive1&show_icons=true&theme=transparent&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Foxactive1&layout=compact&theme=transparent&hide_border=true&langs_count=8)
+
 </div>
 
 ---
 
-## 📬 Contato
+## Contato
 
-| Canal | Link |
-|---|---|
-| 📧 E-mail | [innovaideia2023@gmail.com](mailto:innovaideia2023@gmail.com) |
-| 🌐 Portfólio | [innovaideia-github-io.vercel.app](https://innovaideia-github-io.vercel.app/) |
-| 🔗 LinkedIn | [linkedin.com/in/dione-castro-alves](https://linkedin.com/in/dione-castro-alves) |
-| 💻 GitHub | [github.com/Foxactive1](https://github.com/Foxactive1) |
-
----
+- **E-mail:** [innovaideia2023@gmail.com](mailto:innovaideia2023@gmail.com)
+- **LinkedIn:** [linkedin.com/in/dione-castro-alves](https://linkedin.com/in/dione-castro-alves)
+- **Portfólio:** [InNovaIdeia](https://innovaideia-github-io.vercel.app/)
+- **GitHub:** [@Foxactive1](https://github.com/Foxactive1)
 
 <div align="center">
 
 **InNovaIdeia Assessoria em Tecnologia®**  
-*Consultoria · Desenvolvimento · IA · Treinamento · Inovação*
-
-⚡ *Feito com Python e propósito — de Franca/SP para o Brasil.*
+*Consultoria · Desenvolvimento de Software · IA Aplicada · Automação*
 
 </div>
