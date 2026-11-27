@@ -173,12 +173,52 @@ Interface demonstrativa de ERP com dashboard, PDV, clientes, produtos, estoque, 
 
 ---
 
-## Estatísticas GitHub
+## GitHub Analytics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Foxactive1&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Foxactive1&layout=compact&theme=transparent&hide_border=true&langs_count=8)
+<a href="https://github.com/Foxactive1">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Foxactive1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=34D399&text_color=C9D1D9&rank_icon=github" alt="Estatísticas gerais do GitHub" />
+</a>
+<a href="https://github.com/Foxactive1">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Foxactive1&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&hide=html,css" alt="Linguagens mais utilizadas" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Foxactive1">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Foxactive1&theme=github-dark-blue&hide_border=true&background=0D1117&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE" alt="Sequência de contribuições" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Foxactive1">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Foxactive1&bg_color=0D1117&color=C9D1D9&line=22D3EE&point=34D399&area=true&hide_border=true&custom_title=Hist%C3%B3rico%20de%20contribui%C3%A7%C3%B5es" alt="Gráfico de atividade do GitHub" />
+</a>
+
+</div>
+
+> **Nota:** os painéis são gerados dinamicamente por serviços externos e podem apresentar indisponibilidade ou atraso de atualização. As métricas refletem a atividade reconhecida pelo GitHub, não o total de horas, entregas ou impacto de cada produto.
+
+## Project Insights
+
+<div align="center">
+
+| **SyncroWay** | **InDataPilot** |
+|:---:|:---:|
+| <a href="https://github.com/Foxactive1/syncroway_backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Foxactive1&repo=syncroway_backend&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=34D399" width="100%" alt="Card do repositório SyncroWay" /></a> | <a href="https://github.com/Foxactive1/indatapilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Foxactive1&repo=indatapilot&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=34D399" width="100%" alt="Card do repositório InDataPilot" /></a> |
+| **InDataLab** | **FormalizeAI** |
+| <a href="https://github.com/Foxactive1/inDataLab_v2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Foxactive1&repo=inDataLab_v2&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=34D399" width="100%" alt="Card do repositório InDataLab" /></a> | <a href="https://github.com/Foxactive1/formalizeAi_v2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Foxactive1&repo=formalizeAi_v2&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=34D399" width="100%" alt="Card do repositório FormalizeAI" /></a> |
+| **InNova Plataforma** | **InNovaERP** |
+| <a href="https://github.com/Foxactive1/innova-plataforma"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Foxactive1&repo=innova-plataforma&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=34D399" width="100%" alt="Card do repositório InNova Plataforma" /></a> | <a href="https://github.com/Foxactive1/ErP-innova"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Foxactive1&repo=ErP-innova&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=34D399" width="100%" alt="Card do repositório InNovaERP" /></a> |
+
+</div>
+
+<div align="center">
+
+[![Seguidores](https://img.shields.io/github/followers/Foxactive1?label=Seguidores&style=for-the-badge&logo=github&color=161B22)](https://github.com/Foxactive1?tab=followers)
+[![Repositórios públicos](https://img.shields.io/badge/Projetos-em%20destaque-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Foxactive1?tab=repositories)
+[![Perfil](https://img.shields.io/badge/Perfil-Foxactive1-0D1117?style=for-the-badge&logo=github&logoColor=34D399)](https://github.com/Foxactive1)
 
 </div>
 
